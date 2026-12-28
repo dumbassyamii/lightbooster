@@ -2,7 +2,7 @@
 
 LightBooster is a free Windows 11 tool for tuning game performance and measuring latency. Compare **FPS, frame time and ping** before and after changing a setting to see what works on your PC. Search **66 settings and tools** or edit game settings for **Fortnite, Roblox and Apex Legends**.
 
-**[Download for Windows 11 x64](https://github.com/dumbassyamii/lightbooster/releases/latest/download/LightBooster_installer.exe)** · [All releases](https://github.com/dumbassyamii/lightbooster/releases)
+**[Download the latest LightBooster for Windows 11 x64](https://github.com/dumbassyamii/lightbooster/releases/latest/download/LightBooster_installer.exe)** · [What's new](https://github.com/dumbassyamii/lightbooster/releases/latest) · [All releases](https://github.com/dumbassyamii/lightbooster/releases)
 
 > **Background RAM (window hidden)** · The **0.1–0.2 MB** figure applies only when LightBooster is idle in the system tray. We measured the app’s [private working set](https://learn.microsoft.com/en-us/windows/win32/procthread/process-working-set) on one PC over 65 seconds (240 samples, rounded to one decimal place). Opening the window, scanning games or downloading updates can increase RAM use.
 
@@ -26,7 +26,7 @@ Select a chart to compare both runs second by second. **Retest After** keeps the
 
 </details>
 
-## Settings and tools in 5.0.0
+## Settings and tools
 
 Press **Ctrl+K** or **Ctrl+F** to search in English or Hungarian. Use **Ctrl+Tab** to change categories and **Enter** to jump to a control. You decide whether to apply it.
 
@@ -36,9 +36,9 @@ Press **Ctrl+K** or **Ctrl+F** to search in English or Hungarian. Use **Ctrl+Tab
 | General | 10 | Adjust mouse acceleration, the Sticky Keys prompt, transparency, startup delay and the global shortcut. Clean disks, check drive health, create a system report or export and import settings. |
 | Performance | 33 | Tune scheduling, memory, power, graphics and networking. Choose a preset or change individual settings. |
 | System | 14 | Manage startup apps, Windows Update, Copilot, Explorer, hibernation, Fast Startup, Sticky Keys and Edge. Test or restore DNS settings and move user folders. |
-| Extra Apps | 2 | Save installers or install any of 23 apps. Office has seven separate installation choices. |
+| Extra Apps | 2 | Save installers or install any of 26 apps. Office has seven separate installation choices. |
 | CRU | 1 | **Custom Resolutions** adds display modes per monitor. Applying changes can restart the graphics driver. |
-| NVIDIA | 1 | **NVIDIA Driver Clean Install** opens a separately supplied copy of NVCleanstall after a publisher check. |
+| NVIDIA | 1 | **NVIDIA Driver Clean Install** opens NVCleanstall. If it’s missing, LightBooster downloads it from TechPowerUp and checks its SHA-256, publisher and product name before opening it. |
 | **Total** | **66** | 40 individual switches, 3 presets, 4 GPU entries, 1 Priority Split selector and 18 tools or actions. |
 
 The 66 entries count search results. The game editors and Playbook Builder have their own controls, listed below.
@@ -128,7 +128,7 @@ The counters show active switches in each group. **Comp Tweaks** has eight switc
 - **Windowed Optimizations** enables the Windows presentation upgrade for compatible windowed games.
 - **Disable Nagle's** changes how TCP sends and acknowledges small packets.
 - **Disable Network Throttling** removes the Windows multimedia network processing limit.
-- **Disable HPET** only saves your preference in 5.0.0. The system timer stays unchanged.
+- **Disable HPET** only saves your preference. The system timer stays unchanged.
 - **Disable Dynamic Tick** changes idle timer behavior after a restart.
 - **Pause Update Services** pauses automatic Windows updates while leaving the services used by Microsoft Store available. Security updates may be delayed.
 
@@ -167,25 +167,25 @@ Close the game and back up its configuration. Use **Set Path** if automatic dete
 ## App downloads and Custom Windows
 
 <details>
-<summary><strong>Extra Apps</strong> · 23 apps and 7 Office options</summary>
+<summary><strong>Extra Apps</strong> · 26 apps and 7 Office options</summary>
 
 Select one or more apps, then choose an action.
 
 - **Download Only** saves verified installers to `%USERPROFILE%\Downloads\LightBooster`, even for apps already installed. Use **Open Folder** to find them. Some installers download more files when run.
 - **Download & Install** starts immediately and can accept publisher and Microsoft Store terms. Select only apps you are licensed to use. Windows or a vendor may still require input.
 
-Each tile shows its own progress. In install mode, LightBooster checks for the installed program or Store package. For Discord, Spotify, Lunar Client and Roblox Player, it also repairs missing or broken shortcuts. **Repaired** means the client was already present. **Downloaded** means the installer was saved.
+Each tile shows its own progress. In install mode, LightBooster checks for the installed program or Store package. For Discord, Spotify, Lunar Client and Roblox Player, it also repairs missing or broken shortcuts. **Repaired** means LightBooster fixed an existing installation or its shortcuts. **Downloaded** means the installer was saved.
 
 If a tile says **Failed** or **Check setup**, hover over it for details or use **Open Folder** to read `downloads.log`. Check whether setup is still running before retrying.
 
-**Install Path** gives each supported app its own subfolder. **DEF** restores default locations.
+**Install Path** gives each supported app its own subfolder. **DEF** restores default locations. If an installer ignores your chosen folder, LightBooster also checks the app’s usual location.
 
 **ChatGPT and Bluetooth Audio Receiver** use Microsoft Store. If WinGet is unavailable, LightBooster can use Microsoft's online installers. Both apps need internet and working Store services. If an earlier LightBooster version disabled those services, run LightBooster as administrator and restart Windows if the tile says **Restart needed**.
 
 - **Browsers (4)** include Brave, Google Chrome, Opera and Opera GX.
-- **Gaming (6)** includes Steam, Roblox, Medal, Lunar Client, EA app and SteelSeries GG.
+- **Gaming (8)** includes Steam, Roblox, Medal, Lunar Client, EA app, SteelSeries GG, Ubisoft Connect and Epic Games Launcher.
 - **Communication and media (5)** include Discord, Spotify, Meta Horizon Link, ChatGPT and Bluetooth Audio Receiver.
-- **Utilities (8)** include AnyDesk, BitTorrent, Oracle VirtualBox, WinRAR, 7-Zip, Cisco Packet Tracer, Freebuff and Inno Setup Compiler.
+- **Utilities (9)** include AnyDesk, BitTorrent, Oracle VirtualBox, WinRAR, 7-Zip, Cisco Packet Tracer, Freebuff, Inno Setup Compiler and Obsidian.
 
 **Cisco Packet Tracer 9.0.1** uses a local copy or a third-party Internet Archive mirror. LightBooster checks the file hash and Cisco signature. Review [Cisco's usage restrictions](https://www.cisco.com/c/dam/en_us/about/doing_business/legal/seula/cisco-packet-tracer-software.pdf) before downloading.
 
