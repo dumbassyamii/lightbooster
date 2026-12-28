@@ -4,7 +4,7 @@ LightBooster is a free Windows 11 tool for tuning game performance and measuring
 
 **[Download for Windows 11 x64](https://github.com/dumbassyamii/lightbooster/releases/latest/download/LightBooster_installer.exe)** · [All releases](https://github.com/dumbassyamii/lightbooster/releases)
 
-> **Background RAM** · With LightBooster idle in the system tray, Windows reported **0.1–0.2 MB** of private RAM on the test PC (240 samples over 65 seconds, rounded to one decimal place). This measures the app’s [private working set](https://learn.microsoft.com/en-us/windows/win32/procthread/process-working-set). Usage can rise during scans and updates.
+> **Background RAM (window hidden)** · The **0.1–0.2 MB** figure applies only when LightBooster is idle in the system tray. We measured the app’s [private working set](https://learn.microsoft.com/en-us/windows/win32/procthread/process-working-set) on one PC over 65 seconds (240 samples, rounded to one decimal place). Opening the window, scanning games or downloading updates can increase RAM use.
 
 Run `LightBooster_installer.exe` as administrator. Setup downloads the .NET 8 Desktop Runtime x64 if missing. [Microsoft lists November 10, 2026 as the end of support for .NET 8](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
 
