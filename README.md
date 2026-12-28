@@ -6,7 +6,6 @@ LightBooster is a free Windows 11 tool for tuning game performance and measuring
 
 Run `LightBooster_installer.exe` as administrator. Setup downloads the .NET 8 Desktop Runtime x64 if missing. [Microsoft lists November 10, 2026 as the end of support for .NET 8](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
 
-**Coming from 4.9.7?** Install 5.0.0 manually once to switch to signed updates.
 
 <details>
 <summary><strong>Run your first benchmark</strong> · compare one change in the same game</summary>
